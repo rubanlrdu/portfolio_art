@@ -16,7 +16,6 @@ async function loadProjects() {
     cardsHTML += `
       <div class="card">
         <img src="${item.image}" alt="${item.title}" loading="lazy">
-        <span class="tag">${item.category}</span>
         <h3>${item.title}</h3>
         <p>${item.description}</p>
       </div>
