@@ -1,29 +1,45 @@
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0e0e0e;
+}
 
 .masterIntro {
     width: 100%;
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly  ;
+    justify-content: space-evenly;
     align-items: center;
 }
+
 .intro {
     padding: 0px 20px 0px 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items:flex-start;
+    align-items: flex-start;
 }
+
 .intro h1 {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
+    background-color: #e60c0c;
+    padding: 0px 5px 0px 5px;
+    font-size: 3.5rem;
+    font-weight: 900;
 }
+
 .intro p {
-    text-align:left;
+    text-align: left;
     min-width: 300px;
     max-width: 600px;
     font-size: 1.2rem;
     line-height: 1.6;
-    color: #555;
+    color: #fffdee;
 }
 
 .myImage {
@@ -36,13 +52,34 @@
 .myImage img {
     width: 100%;
     height: 100%;
-    object-fit:cover;
+    object-fit: cover;
+}
+
+.navBarContainer {
+width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navBar {
+    min-width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.navBar button {
+    background-color: #e60c0c00;
+    border-style: none none solid none;
+    border-color:#606060;
+    color: #fffae9;
+    padding: 0px 0px 10px 0px;
+
 }
 
 .thumbnails {
-    display: grid;
-    /* This is the magic line that makes it responsive: 
-     It fits as many 280px columns as possible, and expands them to fill extra space */
+    display: flex;
+    overflow-x: auto;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
     /* Space between the cards */
@@ -50,16 +87,24 @@
     /* A little breathing room on top and bottom */
 }
 
+.thumbnails::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Edge */
+}
+
 /* --- 2. Card Styling --- */
-.card {
-    background-color: #7a7a7a;
+.thumbnailCard {
+    flex: 0 0 300px;
+    border-radius: 4px;
+    background-color: #232323;
     display: flex;
     flex-direction: column;
 }
 
 
+
 /* --- 3. Image Styling inside the card --- */
-.card img {
+.thumbnailCard img {
     width: 100%;
     /* Makes the image fill the card */
     height: 100%;
@@ -69,14 +114,33 @@
     border-radius: 4px;
 }
 
-.card h3 {
-    margin: 10px 0 5px 0;
+.thumbnailCard h3 {
+    color: #fffae9;
+    margin: 10px 10px 0px 10px;
     font-size: 1.25rem;
 }
 
-.card p {
-    color: #555;
-    font-size: 0.95rem;
-    line-height: 1.4;
-    margin: 0;
+.cardDetails {
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.cardDetails h4 {
+    border-style: none;
+    border-width: 1px;
+    border-radius: 4px;
+    padding: 0px 5px 0px 5px;
+    margin: 10px;
+}
+
+.cardDetails h4.views {
+    color: #fffae9;
+}
+
+.cardDetails h4.ctr {
+    background-color: #e60c0c;
+    /* Blue */
+    color: #fffae9;
 }

@@ -4,41 +4,47 @@
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/mrBharath.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   },
   {
     "id": 1,
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/elNino.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   },
   {
     "id": 1,
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/middleClass.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   },
   {
     "id": 1,
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/darkWeb.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   },
   {
     "id": 1,
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/pallavaram.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   },
   {
     "id": 1,
     "title": "High-CTR Tech Review Thumbnail",
     "category": "thumbnails",
     "image": "assets/thumbnails/ironManVoice.jpg",
-    "description": "High-contrast lighting split to separate subject from dark background."
+    "views": "1.5 M",
+    "ctr" : "5.8"
   }
 ]
